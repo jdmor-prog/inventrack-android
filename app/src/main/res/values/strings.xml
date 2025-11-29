@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InvenTrack</string>
+    <string name="login">Ingresar</string>
+    <string name="email">Correo Electrónico</string>
+    <string name="password">Contraseña</string>
+    <string name="continue_as_guest">Continuar como Invitado</string>
+    <string name="products">Productos</string>
+    <string name="warehouses">Almacenes</string>
+    <string name="movements">Movimientos</string>
+    <string name="profile">Perfil</string>
+    <string name="logout">Cerrar Sesión</string>
+    <string name="add_product">Agregar Producto</string>
+    <string name="edit">Editar</string>
+    <string name="delete">Eliminar</string>
+    <string name="loading">Cargando...</string>
+    <string name="error_loading">Error al cargar datos</string>
+</resources>
